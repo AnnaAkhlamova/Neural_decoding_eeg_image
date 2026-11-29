@@ -1,0 +1,324 @@
+{
+ "seed": 0,
+ "val_frac": 0.1,
+ "validation_concepts": [
+  "00005_air_conditioner",
+  "00009_airboat",
+  "00013_almond",
+  "00025_anteater",
+  "00027_anvil",
+  "00034_arch",
+  "00044_axe",
+  "00051_badger",
+  "00062_bandage",
+  "00077_basketball_hoop",
+  "00080_bat2",
+  "00082_bathrobe",
+  "00084_baton1",
+  "00094_beanie",
+  "00113_binder",
+  "00115_bird",
+  "00123_blazer",
+  "00127_blinder",
+  "00134_blueberry",
+  "00136_boar",
+  "00147_book",
+  "00172_branch",
+  "00191_bulldozer",
+  "00211_cake_mix",
+  "00241_caramel",
+  "00263_cereal",
+  "00268_chalkboard",
+  "00321_cloud",
+  "00324_coal",
+  "00360_corkboard",
+  "00371_cotton_candy",
+  "00382_crayfish",
+  "00396_crystal_ball",
+  "00401_cup",
+  "00403_curling_iron",
+  "00418_desk",
+  "00419_detonator",
+  "00458_dryer",
+  "00460_duckling",
+  "00484_emerald",
+  "00485_enchilada",
+  "00504_fern",
+  "00507_fig",
+  "00519_fire_pit",
+  "00533_flamethrower",
+  "00538_flatiron",
+  "00562_frame",
+  "00575_garbage",
+  "00586_gear",
+  "00587_gearshift",
+  "00592_ginger",
+  "00595_girl",
+  "00597_glasses",
+  "00599_glue",
+  "00604_goggles",
+  "00617_grapevine",
+  "00619_grate",
+  "00638_gun",
+  "00647_hairnet",
+  "00652_hamster",
+  "00661_harmonica",
+  "00670_headband",
+  "00674_headphones",
+  "00696_honeypot",
+  "00698_hook1",
+  "00711_hotplate",
+  "00721_ice-cream_cone",
+  "00722_ice_cream",
+  "00736_ivy",
+  "00757_jump_rope",
+  "00759_kale",
+  "00760_kaleidoscope",
+  "00763_kazoo",
+  "00776_knife",
+  "00795_latte",
+  "00808_lemonade",
+  "00820_lighter",
+  "00823_lingerie",
+  "00826_lip_gloss",
+  "00832_locker",
+  "00834_log",
+  "00841_lunchbox",
+  "00845_machine_gun",
+  "00898_mold2",
+  "00901_mongoose",
+  "00912_mousepad",
+  "00918_muffin",
+  "00937_nest",
+  "00939_nightshirt",
+  "00948_oar",
+  "00950_octopus",
+  "00953_oilcan",
+  "00975_palm_tree",
+  "00988_paperclip",
+  "00994_pasta",
+  "00995_pastry",
+  "01008_peeler",
+  "01015_penguin",
+  "01020_pepper_mill",
+  "01027_petal",
+  "01030_phone_booth",
+  "01037_piggy_bank",
+  "01057_place_mat",
+  "01061_plate",
+  "01068_plunger",
+  "01073_polar_bear",
+  "01090_potato",
+  "01093_potpie",
+  "01098_printer",
+  "01109_pump",
+  "01124_rack2",
+  "01125_racket",
+  "01132_rain_gauge",
+  "01133_raincoat",
+  "01162_rifle",
+  "01177_rollerskate",
+  "01201_sandcastle",
+  "01220_school_bus",
+  "01232_screwdriver",
+  "01233_scuba",
+  "01234_sea_urchin",
+  "01243_sewage",
+  "01247_shark",
+  "01252_sheep",
+  "01253_sheet",
+  "01262_shoe_polish",
+  "01268_shorts",
+  "01279_sickle",
+  "01287_skeleton",
+  "01299_slime",
+  "01303_slot_machine",
+  "01315_snowman",
+  "01318_snowsuit",
+  "01324_sofa_bed",
+  "01360_squirt_gun",
+  "01371_starfish",
+  "01378_stereo",
+  "01393_straightjacket",
+  "01398_streetlight",
+  "01408_sundial",
+  "01412_surfboard",
+  "01436_taco",
+  "01445_tape_measure",
+  "01455_teapot",
+  "01460_telephone_pole",
+  "01462_tennis_ball",
+  "01464_terrarium",
+  "01471_thread",
+  "01515_trampoline",
+  "01516_trap",
+  "01528_trolley",
+  "01531_trough",
+  "01539_tumbleweed",
+  "01553_ukulele",
+  "01559_urn",
+  "01563_vase",
+  "01606_wedding_cake",
+  "01607_wedge",
+  "01610_whale",
+  "01616_whistle",
+  "01637_worm",
+  "01638_wrap",
+  "01639_wrapping_paper",
+  "01647_yarn",
+  "01650_yoke"
+ ],
+ "n_training_concepts": 1489,
+ "loso_folds": {
+  "sub-01": {
+   "val": [
+    "sub-02",
+    "sub-03"
+   ],
+   "train": [
+    "sub-04",
+    "sub-05",
+    "sub-06",
+    "sub-07",
+    "sub-08",
+    "sub-09",
+    "sub-10"
+   ]
+  },
+  "sub-02": {
+   "val": [
+    "sub-03",
+    "sub-04"
+   ],
+   "train": [
+    "sub-01",
+    "sub-05",
+    "sub-06",
+    "sub-07",
+    "sub-08",
+    "sub-09",
+    "sub-10"
+   ]
+  },
+  "sub-03": {
+   "val": [
+    "sub-04",
+    "sub-05"
+   ],
+   "train": [
+    "sub-01",
+    "sub-02",
+    "sub-06",
+    "sub-07",
+    "sub-08",
+    "sub-09",
+    "sub-10"
+   ]
+  },
+  "sub-04": {
+   "val": [
+    "sub-05",
+    "sub-06"
+   ],
+   "train": [
+    "sub-01",
+    "sub-02",
+    "sub-03",
+    "sub-07",
+    "sub-08",
+    "sub-09",
+    "sub-10"
+   ]
+  },
+  "sub-05": {
+   "val": [
+    "sub-06",
+    "sub-07"
+   ],
+   "train": [
+    "sub-01",
+    "sub-02",
+    "sub-03",
+    "sub-04",
+    "sub-08",
+    "sub-09",
+    "sub-10"
+   ]
+  },
+  "sub-06": {
+   "val": [
+    "sub-07",
+    "sub-08"
+   ],
+   "train": [
+    "sub-01",
+    "sub-02",
+    "sub-03",
+    "sub-04",
+    "sub-05",
+    "sub-09",
+    "sub-10"
+   ]
+  },
+  "sub-07": {
+   "val": [
+    "sub-08",
+    "sub-09"
+   ],
+   "train": [
+    "sub-01",
+    "sub-02",
+    "sub-03",
+    "sub-04",
+    "sub-05",
+    "sub-06",
+    "sub-10"
+   ]
+  },
+  "sub-08": {
+   "val": [
+    "sub-09",
+    "sub-10"
+   ],
+   "train": [
+    "sub-01",
+    "sub-02",
+    "sub-03",
+    "sub-04",
+    "sub-05",
+    "sub-06",
+    "sub-07"
+   ]
+  },
+  "sub-09": {
+   "val": [
+    "sub-10",
+    "sub-01"
+   ],
+   "train": [
+    "sub-02",
+    "sub-03",
+    "sub-04",
+    "sub-05",
+    "sub-06",
+    "sub-07",
+    "sub-08"
+   ]
+  },
+  "sub-10": {
+   "val": [
+    "sub-01",
+    "sub-02"
+   ],
+   "train": [
+    "sub-03",
+    "sub-04",
+    "sub-05",
+    "sub-06",
+    "sub-07",
+    "sub-08",
+    "sub-09"
+   ]
+  }
+ }
+}
