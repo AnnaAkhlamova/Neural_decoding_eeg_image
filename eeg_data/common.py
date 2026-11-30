@@ -84,7 +84,7 @@ class _U(pickle.Unpickler):
 def safe_load(path):
     with open(path, 'rb') as f:
         v = np.lib.format.read_magic(f)
-        np.lib.format._read_array_header(f, v)
+        np.lib.format.read_array_header_1_0(f) if v == (1, 0) else np.lib.format.read_array_header_2_0(f)
         obj = _U(f).load()
     return obj.item() if isinstance(obj, np.ndarray) and obj.shape == () else obj
 
